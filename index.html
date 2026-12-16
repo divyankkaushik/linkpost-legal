@@ -1,0 +1,771 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3e9d2">
+
+  <title>Privacy Policy | LinkPost</title>
+  <meta name="description" content="Read the LinkPost Privacy Policy to understand how we collect, use, store, and protect your information.">
+
+  <style>
+    :root {
+      --paper: #f3e9d2;
+      --paper-light: #fffaf0;
+      --yellow: #f5cf55;
+      --red: #e6392b;
+      --blue: #1d4e89;
+      --ink: #252525;
+      --muted: #625d52;
+      --border: #292929;
+      --shadow: 5px 5px 0 var(--border);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(#d7c9a8 0.7px, transparent 0.7px),
+        var(--paper);
+      background-size: 12px 12px;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--blue);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: var(--red);
+    }
+
+    .topbar {
+      background: var(--yellow);
+      border-bottom: 3px solid var(--border);
+      padding: 15px 20px;
+    }
+
+    .topbar-inner {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .brand {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      text-shadow: 2px 2px 0 white;
+    }
+
+    .brand span {
+      color: var(--red);
+    }
+
+    .home-link {
+      display: inline-block;
+      padding: 8px 15px;
+      color: white;
+      background: var(--blue);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 3px 3px 0 var(--border);
+      font-size: 14px;
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: 45px auto 30px;
+      padding: 0 20px;
+    }
+
+    .hero-card {
+      padding: 35px;
+      background: var(--paper-light);
+      border: 3px solid var(--border);
+      border-radius: 15px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "LP";
+      position: absolute;
+      right: 20px;
+      bottom: -45px;
+      font-size: 180px;
+      font-weight: 900;
+      color: rgba(230, 57, 43, 0.07);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 4px 12px;
+      background: var(--red);
+      color: white;
+      border: 2px solid var(--border);
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 15px 0 8px;
+      font-size: clamp(35px, 6vw, 55px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      color: var(--muted);
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 7px 12px;
+      background: #fff0b9;
+      border: 2px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .layout {
+      max-width: 1100px;
+      margin: 35px auto 70px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 255px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 20px;
+      padding: 20px;
+      background: var(--yellow);
+      border: 3px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--border);
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 6px 0;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(37, 37, 37, 0.35);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .toc a:hover {
+      color: var(--red);
+      padding-left: 5px;
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .policy-section {
+      margin-bottom: 22px;
+      padding: 25px;
+      background: var(--paper-light);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 3px 3px 0 rgba(37, 37, 37, 0.8);
+      scroll-margin-top: 20px;
+    }
+
+    .policy-section h2 {
+      margin: 0 0 15px;
+      padding-bottom: 10px;
+      color: var(--red);
+      border-bottom: 3px solid var(--yellow);
+      font-size: 23px;
+      line-height: 1.3;
+    }
+
+    .policy-section h3 {
+      margin: 20px 0 7px;
+      color: var(--blue);
+      font-size: 17px;
+    }
+
+    .policy-section p {
+      margin: 10px 0;
+    }
+
+    .policy-section ul {
+      padding-left: 23px;
+    }
+
+    .policy-section li {
+      margin-bottom: 7px;
+    }
+
+    .note {
+      margin: 15px 0;
+      padding: 13px 16px;
+      background: #fff0b9;
+      border-left: 5px solid var(--red);
+      border-radius: 5px;
+    }
+
+    .contact-card {
+      padding: 22px;
+      background: var(--blue);
+      color: white;
+      border: 3px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--border);
+    }
+
+    .contact-card h2 {
+      margin-top: 0;
+      color: var(--yellow);
+    }
+
+    .contact-card a {
+      color: white;
+    }
+
+    footer {
+      padding: 30px 20px;
+      background: var(--ink);
+      color: white;
+      text-align: center;
+      border-top: 5px solid var(--red);
+    }
+
+    footer strong {
+      color: var(--yellow);
+      font-size: 22px;
+    }
+
+    footer p {
+      margin: 7px 0;
+      color: #dedede;
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .toc-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 15px;
+      }
+
+      .hero {
+        margin-top: 25px;
+      }
+
+      .hero-card {
+        padding: 25px 20px;
+      }
+
+      .policy-section {
+        padding: 20px;
+      }
+
+      .brand {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .toc-links {
+        grid-template-columns: 1fr;
+      }
+
+      .home-link {
+        font-size: 12px;
+        padding: 7px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://linkpost-18420.web.app">
+        Link<span>Post</span>
+      </a>
+      <a class="home-link" href="https://linkpost-18420.web.app">
+        ← Back to LinkPost
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <span class="eyebrow">Your privacy matters</span>
+      <h1>Privacy Policy</h1>
+      <p>
+        At LinkPost, we believe sharing should be simple and privacy should
+        be taken seriously. This policy explains what information we collect,
+        how we use it, and the choices available to you when using LinkPost.
+      </p>
+      <span class="updated">Effective date: December 16, 2026</span>
+    </div>
+  </section>
+
+  <main class="layout">
+
+    <aside class="toc">
+      <h2>On this page</h2>
+      <nav class="toc-links">
+        <a href="#introduction">1. Introduction</a>
+        <a href="#information">2. Information We Collect</a>
+        <a href="#use">3. How We Use Information</a>
+        <a href="#sharing">4. Sharing Information</a>
+        <a href="#storage">5. Storage and Security</a>
+        <a href="#retention">6. Retention and Deletion</a>
+        <a href="#permissions">7. App Permissions</a>
+        <a href="#children">8. Children's Privacy</a>
+        <a href="#international">9. International Processing</a>
+        <a href="#choices">10. Your Choices</a>
+        <a href="#external">11. External Links</a>
+        <a href="#changes">12. Policy Changes</a>
+        <a href="#contact">13. Contact Us</a>
+      </nav>
+    </aside>
+
+    <div class="content">
+
+      <section class="policy-section" id="introduction">
+        <h2>1. Introduction</h2>
+        <p>
+          LinkPost is a social link-sharing application that allows users
+          to discover and share links, interact with other users, and
+          communicate through messaging and other social features.
+        </p>
+        <p>
+          This Privacy Policy applies to the LinkPost mobile application
+          and its associated website and services.
+        </p>
+        <p>
+          By using LinkPost, you acknowledge that your information may be
+          collected and processed as described in this policy.
+        </p>
+      </section>
+
+      <section class="policy-section" id="information">
+        <h2>2. Information We Collect</h2>
+        <p>
+          Depending on how you use LinkPost and which features you access,
+          we may collect the following categories of information:
+        </p>
+
+        <h3>A. Account and Profile Information</h3>
+        <ul>
+          <li>Email address.</li>
+          <li>Username and display name.</li>
+          <li>Profile photo or avatar.</li>
+          <li>Authentication identifiers associated with your account.</li>
+          <li>Account settings and preferences.</li>
+        </ul>
+        <p>
+          If you sign in using Google, authentication information is
+          processed through Google Sign-In and Firebase Authentication.
+        </p>
+
+        <h3>B. Content You Share</h3>
+        <ul>
+          <li>Links and URLs you submit.</li>
+          <li>Captions, descriptions and other text you publish.</li>
+          <li>Comments and replies.</li>
+          <li>Reactions and other interactions.</li>
+          <li>Images and files you choose to upload or share.</li>
+        </ul>
+
+        <h3>C. Private Messages</h3>
+        <p>
+          When you use LinkPost messaging, we process information needed
+          to deliver and display conversations, which may include:
+        </p>
+        <ul>
+          <li>Message text and supported attachments.</li>
+          <li>Conversation participants and associated user identifiers.</li>
+          <li>Message timestamps and delivery-related information.</li>
+          <li>Message reactions and related interactions.</li>
+        </ul>
+        <div class="note">
+          Private messaging does not mean that messages are end-to-end
+          encrypted. Do not use LinkPost to send information that you
+          require to remain confidential from the service provider.
+        </div>
+
+        <h3>D. Device and Technical Information</h3>
+        <p>
+          We and our service providers may process technical information
+          such as:
+        </p>
+        <ul>
+          <li>Device type, operating system and app version.</li>
+          <li>IP address and general network information.</li>
+          <li>Crash reports, diagnostics and performance information.</li>
+          <li>Identifiers used for app functionality and notifications.</li>
+          <li>Firebase Cloud Messaging tokens where applicable.</li>
+        </ul>
+
+        <h3>E. Analytics Information</h3>
+        <p>
+          We may use analytics services to understand application usage,
+          feature performance, engagement and technical issues.
+          This may include app interactions, usage events and diagnostics.
+        </p>
+
+        <h3>F. Advertising Information</h3>
+        <p>
+          LinkPost may display advertisements through Google AdMob on
+          Android and Google AdSense on the web.
+        </p>
+        <p>
+          Advertising providers may automatically collect or process
+          information such as IP address, advertising or device identifiers,
+          app interactions, diagnostics and approximate location inferred
+          from IP address, subject to their services and applicable settings.
+        </p>
+      </section>
+
+      <section class="policy-section" id="use">
+        <h2>3. How We Use Your Information</h2>
+        <p>We use collected information for purposes including:</p>
+        <ul>
+          <li>Creating and managing user accounts.</li>
+          <li>Authenticating users and maintaining account security.</li>
+          <li>Displaying profiles and user-submitted content.</li>
+          <li>Publishing and sharing links, comments and replies.</li>
+          <li>Delivering messages and supported attachments.</li>
+          <li>Managing reactions, followers and other social features.</li>
+          <li>Sending notifications about messages and app activity.</li>
+          <li>Providing customer support and responding to requests.</li>
+          <li>Monitoring performance and fixing bugs.</li>
+          <li>Detecting spam, abuse, fraudulent activity and security threats.</li>
+          <li>Displaying and measuring advertisements where applicable.</li>
+          <li>Complying with legal obligations.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="sharing">
+        <h2>4. How We Share Information</h2>
+        <p>
+          We do not sell your personal information to third parties.
+          However, information may be shared in the following circumstances:
+        </p>
+
+        <h3>A. Service Providers</h3>
+        <p>
+          LinkPost uses third-party services to operate and improve the app.
+          Depending on the features you use, these may include:
+        </p>
+        <ul>
+          <li>
+            <strong>Firebase Authentication:</strong> account registration,
+            login and authentication.
+          </li>
+          <li>
+            <strong>Cloud Firestore:</strong> storing and retrieving app
+            data, profiles, social interactions and messaging information.
+          </li>
+          <li>
+            <strong>Firebase Storage:</strong> storing supported uploaded
+            images and files.
+          </li>
+          <li>
+            <strong>Firebase Cloud Messaging:</strong> delivering push
+            notifications.
+          </li>
+          <li>
+            <strong>Firebase Analytics:</strong> understanding application
+            usage and performance, where enabled.
+          </li>
+          <li>
+            <strong>Google Sign-In:</strong> allowing users to authenticate
+            using their Google accounts.
+          </li>
+          <li>
+            <strong>Google AdMob and AdSense:</strong> displaying and
+            measuring advertisements.
+          </li>
+        </ul>
+
+        <p>
+          These providers process information according to their own
+          privacy policies and applicable service terms.
+        </p>
+
+        <h3>B. Other Users</h3>
+        <p>
+          Information you choose to publish or share through public or
+          social features may be visible to other LinkPost users.
+          Information sent through private messaging is intended for the
+          conversation participants, but is processed by LinkPost to
+          provide the messaging service.
+        </p>
+
+        <h3>C. Legal and Security Requirements</h3>
+        <p>
+          We may disclose information when reasonably necessary to comply
+          with applicable laws, respond to valid legal requests, enforce
+          our terms, or protect the rights, safety and security of users
+          and LinkPost.
+        </p>
+      </section>
+
+      <section class="policy-section" id="storage">
+        <h2>5. Data Storage and Security</h2>
+        <p>
+          LinkPost uses Firebase services and associated infrastructure
+          to store and process information.
+        </p>
+        <p>
+          We use reasonable technical and organisational measures intended
+          to protect information against unauthorised access, alteration,
+          disclosure or destruction.
+        </p>
+        <p>
+          These measures may include access controls, authentication,
+          secure communication protocols and service-provider security
+          features.
+        </p>
+        <p>
+          However, no method of electronic transmission or storage is
+          completely secure. We cannot guarantee absolute security.
+        </p>
+      </section>
+
+      <section class="policy-section" id="retention">
+        <h2>6. Data Retention and Account Deletion</h2>
+        <p>
+          We retain information for as long as reasonably necessary to
+          provide LinkPost services, maintain accounts, meet legal
+          obligations, resolve disputes and protect the platform.
+        </p>
+        <p>
+          You may request deletion of your LinkPost account using the
+          account deletion feature provided in the app.
+        </p>
+        <p>
+          When an account deletion request is processed, we intend to
+          delete the account and associated personal information, subject
+          to applicable legal obligations and legitimate retention needs.
+        </p>
+        <p>
+          Some information may remain temporarily in backups or records
+          where necessary for security, legal compliance or dispute
+          resolution. Such information will be handled in accordance
+          with applicable requirements.
+        </p>
+        <div class="note">
+          Deleting the LinkPost account does not automatically delete
+          information held independently by Google or other third-party
+          providers. You may need to contact those providers separately.
+        </div>
+        <p>
+          For account deletion assistance, contact:
+          <a href="mailto:divyankhere98@gmail.com">divyankhere98@gmail.com</a>
+        </p>
+      </section>
+
+      <section class="policy-section" id="permissions">
+        <h2>7. App Permissions</h2>
+        <p>
+          LinkPost may request certain device permissions depending on
+          the features you choose to use. These may include:
+        </p>
+        <ul>
+          <li>
+            <strong>Internet access:</strong> to connect to LinkPost
+            services and load content.
+          </li>
+          <li>
+            <strong>Network state:</strong> to check network connectivity.
+          </li>
+          <li>
+            <strong>Notifications:</strong> to deliver message and
+            activity notifications.
+          </li>
+          <li>
+            <strong>Photos and files:</strong> to allow you to select
+            and upload supported content when using relevant features.
+          </li>
+        </ul>
+        <p>
+          You can manage available permissions through your device
+          settings. Disabling certain permissions may affect related
+          features.
+        </p>
+      </section>
+
+      <section class="policy-section" id="children">
+        <h2>8. Children's Privacy</h2>
+        <p>
+          LinkPost is not designed for children under the age of 13.
+          We do not knowingly collect personal information from children
+          under 13.
+        </p>
+        <p>
+          If we become aware that personal information has been collected
+          from a child under 13 without appropriate authorisation, we will
+          take reasonable steps to address the situation, including
+          deleting the information where required.
+        </p>
+        <p>
+          If you believe a child has provided personal information to
+          LinkPost, please contact us.
+        </p>
+      </section>
+
+      <section class="policy-section" id="international">
+        <h2>9. International Data Processing</h2>
+        <p>
+          LinkPost may be used by people in different countries.
+          Our service providers may process or store information on
+          servers located in countries other than your country of residence.
+        </p>
+        <p>
+          Where required, appropriate safeguards and protections will
+          be applied to international data transfers in accordance with
+          applicable data protection laws.
+        </p>
+      </section>
+
+      <section class="policy-section" id="choices">
+        <h2>10. Your Choices and Privacy Rights</h2>
+        <p>
+          Depending on your location and applicable laws, you may have
+          rights to:
+        </p>
+        <ul>
+          <li>Request access to your personal information.</li>
+          <li>Request correction of inaccurate information.</li>
+          <li>Request deletion of your account and personal information.</li>
+          <li>Withdraw consent where processing is based on consent.</li>
+          <li>Manage available device permissions and notification settings.</li>
+          <li>Exercise applicable rights relating to your personal data.</li>
+        </ul>
+        <p>
+          To make a privacy-related request, contact us using the email
+          address provided below. We may need to verify your identity
+          before processing certain requests.
+        </p>
+      </section>
+
+      <section class="policy-section" id="external">
+        <h2>11. External Links</h2>
+        <p>
+          LinkPost allows users to share and open links to external
+          websites and services.
+        </p>
+        <p>
+          We do not control the privacy practices, content or security
+          of external websites. When you open an external link, the
+          privacy policy and terms of that website apply.
+        </p>
+        <p>
+          We encourage users to exercise caution before opening links
+          and sharing personal information on external websites.
+        </p>
+      </section>
+
+      <section class="policy-section" id="changes">
+        <h2>12. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect
+          changes in LinkPost features, service providers, legal
+          requirements or privacy practices.
+        </p>
+        <p>
+          When we make changes, we will update the effective date
+          displayed at the top of this page. Where required, we will
+          provide additional notice through the app or other appropriate
+          channels.
+        </p>
+        <p>
+          We encourage you to review this page periodically.
+        </p>
+      </section>
+
+      <section class="policy-section" id="contact">
+        <h2>13. Contact Us</h2>
+        <p>
+          If you have questions about this Privacy Policy, your personal
+          information, or a privacy-related request, you can contact us:
+        </p>
+
+        <div class="contact-card">
+          <h2>LinkPost Support</h2>
+          <p><strong>Application:</strong> LinkPost</p>
+          <p>
+            <strong>Website:</strong>
+            <a href="https://linkpost-18420.web.app">
+              https://linkpost-18420.web.app
+            </a>
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:divyankhere98@gmail.com">
+              divyankhere98@gmail.com
+            </a>
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <strong>LinkPost</strong>
+    <p>Share links. Discover ideas. Connect with people.</p>
+    <p>© 2026 LinkPost. All rights reserved.</p>
+    <p>
+      <a href="https://linkpost-18420.web.app">Visit LinkPost</a>
+      &nbsp; | &nbsp;
+      <a href="mailto:divyankhere98@gmail.com">Contact Support</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+```
